@@ -16,26 +16,6 @@ PayPulse is an end-to-end fintech analytics portfolio project built with Python,
 
 Python, Pandas, NumPy, SQLite, SQL, SciPy/Statsmodels, Plotly and Streamlit.
 
-## Requirements
-
-- Windows 10/11, macOS or Linux
-- Python 3.10–3.12 recommended
-- Internet connection for the initial Python package installation
-
-Check Python:
-
-```bash
-python --version
-```
-
-On Windows, if `python` is not recognized, install Python from https://www.python.org/downloads/ and select **Add Python to PATH** during installation.
-
-## Run locally (Windows)
-
-1. Download and extract the project ZIP.
-2. Open the extracted `paypulse` folder in VS Code.
-3. Open the VS Code terminal: **Terminal → New Terminal**.
-4. Create a virtual environment:
 
 ```powershell
 python -m venv .venv
@@ -71,9 +51,6 @@ pip install -r requirements.txt
 ```powershell
 streamlit run app.py
 ```
-
-The dashboard should open in your browser at `http://localhost:8501`.
-
 ### macOS / Linux
 
 ```bash
@@ -205,12 +182,3 @@ This is a portfolio demonstration, not a production payment system. It does not 
 - Automated data-quality tests and unit tests
 - Tableau dashboard version
 - Cloud deployment
-
-## Interview discussion points
-
-Be prepared to explain:
-1. Why payment success rate and payment volume should be monitored together.
-2. How SQL joins and window functions support customer and transaction analysis.
-3. The assumptions behind the two-proportion z-test.
-4. Why statistical significance is different from business significance.
-5. Why the synthetic campaign ROI is illustrative rather than causal.
