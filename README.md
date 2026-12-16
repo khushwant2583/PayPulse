@@ -2,7 +2,6 @@
 
 PayPulse is an end-to-end fintech analytics portfolio project built with Python, SQL, statistical testing and Streamlit. It explores payment performance, customer behaviour, marketing campaign outcomes and A/B experimentation through an interactive dashboard.
 
-> **Important:** PayPulse is an independent educational project. It is not affiliated with PayPal and uses entirely synthetic data. No real customer, payment or PayPal data is included.
 
 ## Features
 
